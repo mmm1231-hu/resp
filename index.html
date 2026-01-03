@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Respect RP | ريسبكت</title>
+    <style>
+        /* التنسيق العام وتطابق الألوان */
+        body {
+            background-color: #0d0221; 
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* شريط التنقل العلوي */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(0, 0, 0, 0.5);
+            border-bottom: 1px solid #2a125a;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links li {
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 14px;
+            color: #ddd;
+            font-weight: 500;
+        }
+
+        .nav-links li:hover { color: #a855f7; }
+
+        .logo-container img { width: 55px; filter: drop-shadow(0 0 8px #7c3aed); }
+
+        /* قسم صناع المحتوى - وضع Soon */
+        .creators-section {
+            padding: 60px 8%;
+            text-align: center;
+            background: linear-gradient(to bottom, #0d0221, #09011a);
+        }
+
+        .creators-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .creator-card {
+            background: #160a2e;
+            padding: 30px 15px;
+            border-radius: 12px;
+            width: 160px;
+            border: 1px solid #2a125a;
+            transition: 0.3s ease;
+        }
+
+        .creator-card:hover { border-color: #7c3aed; transform: translateY(-5px); }
+
+        .soon-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 2px solid #7c3aed;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #1a0b38;
+            color: #7c3aed;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .soon-label { color: #7c3aed; font-weight: bold; letter-spacing: 1px; }
+
+        /* قسم القوانين المطور */
+        .laws-section {
+            max-width: 950px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .laws-intro { text-align: center; margin-bottom: 40px; }
+        .laws-intro h1 { font-size: 32px; margin-bottom: 10px; }
+        .laws-intro p { color: #aaa; font-size: 15px; }
+
+        .accordion-item {
+            background-color: #1a0b38;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border: 1px solid #2a125a;
+            overflow: hidden;
+        }
+
+        .accordion-header {
+            width: 100%;
+            padding: 18px 25px;
+            background: none;
+            border: none;
+            color: white;
+            text-align: right;
+            font-size: 16px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .accordion-header:hover { background: #210d44; }
+
+        .accordion-content {
+            padding: 0 25px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+            background-color: #0d0221;
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        .active .accordion-content { max-height: 300px; padding: 20px 25px; border-top: 1px solid #2a125a; }
+
+        .icon-plus { color: #7c3aed; font-size: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li>الرئيسية</li>
+            <li>صناع المحتوى</li>
+            <li>القوانين</li>
+            <li>تقديم الوظائف</li>
+            <li>المتجر</li>
+        </ul>
+        <div class="logo-container">
+            <img src="https://respect.sa/assets/images/logo.png" alt="Respect Logo">
+        </div>
+    </nav>
+
+    <section class="creators-section">
+        <h2>صناع المحتوى</h2>
+        <div class="creators-grid">
+            <div class="creator-card"><div class="soon-circle">?</div><div class="soon-label">SOON</div></div>
+            <div class="creator-card"><div class="soon-circle">?</div><div class="soon-label">SOON</div></div>
+            <div class="creator-card"><div class="soon-circle">?</div><div class="soon-label">SOON</div></div>
+            <div class="creator-card"><div class="soon-circle">?</div><div class="soon-label">SOON</div></div>
+        </div>
+    </section>
+
+    <section class="laws-section">
+        <div class="laws-intro">
+            <h1>القوانين</h1>
+            <p>يجب ان يكون لديك اطلاع كامل على قوانين ريسبكت</p>
+        </div>
+
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-header">قوانين الحياة الجديدة - NLR <span class="icon-plus">+</span></button>
+                <div class="accordion-content">يمنع العودة لموقع الموت أو تذكر أي أحداث أدت لوفاتك لضمان استمرارية القصة بشكل واقعي.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">الباور جيمنج - PowerGaming <span class="icon-plus">+</span></button>
+                <div class="accordion-content">استخدام الوسائل غير موجودة في اللعبة للحصول على ميزة أو عدم التوافق مع العالم بطريقة معقولة وبشكل واقعي ومنها التالي وهناك الكثير من المواقف والامثلة التي تندرج تحت Powergaming.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">الخوف على الحياة - NVL <span class="icon-plus">+</span></button>
+                <div class="accordion-content">يجب عليك إظهار الخوف الحقيقي على حياتك عند مواجهة خطر محقق أو تهديد بالسلاح.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">الميتا جيمنج Metagaming <span class="icon-plus">+</span></button>
+                <div class="accordion-content">يمنع منعاً باتاً استخدام أي معلومات حصلت عليها خارج اللعبة (مثل الديسكورد أو البثوث) داخل أحداث اللعبة.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">القتل العشوائي - RDM <span class="icon-plus">+</span></button>
+                <div class="accordion-content">يمنع قتل أي لاعب بدون وجود سبب درامي قوي أو تفاعل مسبق يسمح بذلك.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">قانون تقدير الحياة - NWL <span class="icon-plus">+</span></button>
+                <div class="accordion-content">الالتزام بتقدير قيمة الحياة في جميع السيناريوهات وتجنب الانتحار أو التهور غير المبرر.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">القوانين العامة <span class="icon-plus">+</span></button>
+                <div class="accordion-content">تشمل قوانين الاحترام المتبادل، عدم السب والقذف، والالتزام بتعليمات الإدارة.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">نظام الوورنات <span class="icon-plus">+</span></button>
+                <div class="accordion-content">توضيح لآلية التحذيرات والعقوبات التي تفرض عند مخالفة القواعد.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">قوانين (الشرطة - الإسعاف - العصابات) <span class="icon-plus">+</span></button>
+                <div class="accordion-content">تفاصيل العمل داخل المنظمات الرسمية وغير الرسمية وكيفية التفاعل بينها.</div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">قوانين (العدل - الإجرام) <span class="icon-plus">+</span></button>
+                <div class="accordion-content">تنظيم المحاكمات، السجون، والعمليات الإجرامية الكبرى مثل السرقات والاختطاف.</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // كود تشغيل القائمة المنسدلة
+        document.querySelectorAll('.accordion-header').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                item.classList.toggle('active');
+                
+                // تغيير الرمز من + إلى -
+                const icon = button.querySelector('.icon-plus');
+                icon.textContent = item.classList.contains('active') ? '-' : '+';
+            });
+        });
+    </script>
+</body>
+</html>
